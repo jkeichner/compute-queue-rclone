@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>compute-queue rclone · Personal compute queue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>compute-queue rclone</a>
+  <nav><a href="index.html" aria-current="page">Overview</a><a href="privacy.html">Privacy policy</a></nav>
+</header>
+<main>
+  <h1>A personal queue for CPU and GPU jobs</h1>
+  <p class="lead">Jakub Eichner uses compute-queue to schedule experiments on a workstation or Google Colab, save progress and collect results. Only the owner can connect Google Drive through the private dashboard.</p>
+  <div class="flow" aria-label="Job workflow">
+    <b>Queue a job</b><span></span><b>Run locally or on Colab</b><span></span><b>Collect results</b>
+  </div>
+  <h2>Why the app asks for Google Drive access</h2>
+  <p>Drive lets a Colab job load a dataset while the workstation is offline. If the session ends early, the next run can resume from a saved checkpoint. Large results wait in Drive until the workstation can retrieve them.</p>
+  <h2>Which files it can use</h2>
+  <p>The app requests the <code>drive.file</code> permission. It can read, create, update and delete files it creates or that the owner explicitly makes available to it. It does not request access to the entire Drive.</p>
+  <h2>Managing the connection</h2>
+  <p>The owner can reconnect Drive in the dashboard or remove access in <a href="https://myaccount.google.com/connections">Google Account settings</a>. See the <a href="privacy.html">privacy policy</a> for data storage, retention and deletion.</p>
+</main>
+<footer><span>Operated by Jakub Eichner</span><a href="privacy.html#contact">Privacy and support</a></footer>
+</body>
+</html>

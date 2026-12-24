@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light dark;
+  --ink: light-dark(#15273b, #eef5fc);
+  --quiet: light-dark(#42576e, #b4c6da);
+  --line: light-dark(#cbd9e4, #34465c);
+  --link: light-dark(#00674f, #65e1b5);
+  --paper: light-dark(#f8fafc, #101929);
+  --chip: light-dark(#deeee9, #1a3e3a);
+}
+* {box-sizing:border-box}
+body {margin:0; color:var(--ink); background:var(--paper); font:1rem/1.65 system-ui,sans-serif}
+main, header, footer {max-width:56rem; width:90%; margin:auto}
+header,footer,nav {display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+header {padding:24px 0;border-bottom:1px solid var(--line)}
+footer {padding:23px 0 42px;border-top:1px solid var(--line);font-size:.875rem;color:var(--quiet)}
+main {padding:clamp(32px,6vw,72px) 0}
+a {color:var(--link);text-underline-offset:4px}
+a:focus-visible {outline:3px solid currentColor;outline-offset:4px}
+.brand {display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none}
+.mark {width:9px;height:9px;background:var(--link);border-radius:2px;box-shadow:12px 0 var(--line),0 12px var(--line),12px 12px var(--link);margin:0 15px 12px 0}
+nav {font-size:.94rem}
+[aria-current] {font-weight:650;text-decoration:none;color:var(--ink)}
+h1,h2 {line-height:1.12;text-wrap:balance;letter-spacing:-.035em;margin:0}
+h1 {font-size:clamp(2.15rem,6vw,3.8rem); max-width:20ch}
+h2 {font-size:1.28rem;margin-top:1.7em}
+p {margin:.65em 0;max-width:68ch;color:var(--quiet)}
+.lead {font-size:1.16rem;max-width:56ch;margin:1.1em 0 1.65em}
+.flow {display:flex;align-items:center;justify-content:space-between;gap:14px;padding:22px;border-radius:12px;background:var(--chip);font-size:.97rem}
+.flow b {color:var(--link);font-weight:630}
+.flow span {flex:1;height:1px;background:var(--link);position:relative}
+.flow span::after {content:"";position:absolute;right:0;top:-3px;width:6px;height:6px;border:solid var(--link);border-width:1px 1px 0 0;transform:rotate(45deg)}
+code {font-size:.93em;color:var(--ink);overflow-wrap:anywhere}
+@media(max-width:620px) {
+  .flow {flex-direction:column;align-items:flex-start;gap:10px}
+  .flow span {flex:none;width:1px;height:16px;margin-left:8px}
+  .flow span::after {top:auto;bottom:0;right:-3px;transform:rotate(135deg)}
+}

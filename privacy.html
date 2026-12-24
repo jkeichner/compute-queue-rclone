@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · compute-queue rclone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>compute-queue rclone</a>
+  <nav><a href="index.html">Overview</a><a href="privacy.html" aria-current="page">Privacy policy</a></nav>
+</header>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="lead">This policy covers compute-queue rclone, a private application operated by Jakub Eichner for his own computing jobs.</p>
+  <h2>Data and purpose</h2>
+  <p>The app uses Google’s <code>drive.file</code> permission to work with files it creates or the owner explicitly makes available. It reads file names, sizes and checksums to locate and verify datasets, checkpoints and results. It transfers file contents to run jobs, restore progress and deliver outputs.</p>
+  <h2>Where data goes</h2>
+  <p>Jobs run on the owner’s workstation or, when selected, in Google Colab. These workers transfer files directly to and from Google Drive. The private queue server stores the job catalog, status, logs and results. The owner’s configured development tools may receive job summaries and log excerpts.</p>
+  <p>The application does not sell Google user data or use it for advertising. These public information pages do not load analytics or tracking scripts.</p>
+  <h2>Authorization and storage</h2>
+  <p>The queue server stores the renewable Google authorization in a private file. The server sends short-lived access tokens to workers over SSH. Workers with an active token can access the files covered by the app’s permission.</p>
+  <h2>Retention and deletion</h2>
+  <p>Drive job folders normally become eligible for deletion seven days after success or fourteen days after another final outcome. Cleanup waits for the workstation and for outstanding outputs to be retrieved. Active jobs and reusable datasets are kept separately.</p>
+  <p>The owner can delete datasets, local copies, job records and saved credentials separately. Removing the connection in <a href="https://myaccount.google.com/connections">Google Account settings</a> revokes access. It does not erase existing files or copies.</p>
+  <h2 id="contact">Contact</h2>
+  <p>For access, support or deletion requests, contact Jakub Eichner using the support email shown on the Google authorization screen. Do not send passwords, authorization files or job data.</p>
+</main>
+<footer><span>compute-queue rclone</span><a href="index.html">Application overview</a></footer>
+</body>
+</html>
